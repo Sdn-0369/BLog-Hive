@@ -48,7 +48,7 @@ export const Publish = () => {
 
   return (
     <div>
-      <Appbar />
+      <Appbar userName="Anonymous" />
       <div className="flex flex-col items-center justify-center max-w-4xl mx-auto mt-8">
 
         <div className="flex w-full  items-center justify-between mb-4">

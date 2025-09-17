@@ -11,7 +11,7 @@ export const Blogs = () => {
   if (loading) {
     return (
       <div className="bg-slate-200 min-h-screen">
-        <Appbar />
+        <Appbar userName="Anonymous" />
 
         <div className="flex flex-col items-center p-4 gap-8 max-w-2xl mx-auto mt-8">
           <BlogSkeleton />

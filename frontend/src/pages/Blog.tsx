@@ -14,10 +14,10 @@ export const Blog = () => {
     id: id || ""
   });
 
-  if (loading) {
+  if (loading || !blog) {
     return (
       <div>
-        <Appbar></Appbar>
+        <Appbar userName="Anonymous"></Appbar>
         <SinBlogSkeleton></SinBlogSkeleton>
       </div>
     )
@@ -29,7 +29,7 @@ export const Blog = () => {
 
   return (
     <div className="bg-slate-200 min-h-screen">
-      <Appbar userName="anonymous"></Appbar>
+      <Appbar userName={blog.author.name}></Appbar>
       <div className="">
         <Fullblog blog={blog}></Fullblog>
       </div>
