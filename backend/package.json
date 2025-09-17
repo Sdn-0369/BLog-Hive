@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.14.0",
+    "@prisma/extension-accelerate": "^2.0.2",
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "hono": "^4.9.2",
+    "prisma": "^6.14.0",
+    "sdn_common": "^1.0.5",
+    "zod": "^4.1.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250823.0",
+    "wrangler": "^4.4.0"
+  }
+}
